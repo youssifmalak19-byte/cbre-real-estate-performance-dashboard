@@ -4,6 +4,10 @@ A seven-page Power BI report analysing a real-estate sales portfolio: what sold,
 
 > **Independent student project.** This is a personal data-analysis exercise. It is not affiliated with, sponsored by, or endorsed by CBRE. The CBRE name and wordmark appear in the report as the branding of the exercise.
 
+![The dashboard's headline page: six KPI cards above sales by property type, a US map of sales by city, and monthly and yearly sales trends](docs/overview.jpg)
+
+*The headline page: total sales, average price, days on market and the two growth measures, over sales by property type, sales by city, and the monthly and yearly trends.*
+
 ## The data
 
 The dataset was supplied through **GDG on Campus** as part of a data project. Its original provenance is not documented, so the figures below describe the supplied dataset, not any company's real business.
@@ -53,14 +57,25 @@ Read off the report itself, on the supplied dataset:
 
 Those are the dashboard's own outputs on an undocumented dataset. They demonstrate the analysis; they are not a claim about any real market.
 
+![The detail page: average ROI, total profit and occupancy rate above the top and bottom properties, ROI by property type, sales against days on market, and the agent ranking](docs/details.jpg)
+
+*The detail page: return, profit and occupancy over the properties and agents behind the totals.*
+
 ## How it was built
 
 Power BI Desktop 2026.02, from the file's own metadata. The analysis layer is the thirteen DAX measures above rather than a set of hard-coded cards, so the same figures respond to the year, city and property-type slicers on every page. Navigation is handled with report-page buttons instead of the default tab strip, which is why the two presentation pages read as one dashboard with a detail view behind it.
 
-## What is not in this repository
+## What is in this repository
 
-- **No .pbix and no screenshots.** The dataset's provenance is not documented and the report carries a third-party brand, so the report file stays out until that is settled. This repository is the written record of the work.
-- **No DAX source.** It is inside the compressed model, so it is left out rather than guessed at.
-- **No dataset link**, for the same reason as the first point.
+| File | What it is |
+|---|---|
+| `README.md` | This write-up |
+| `docs/overview.jpg` | The headline page: KPIs, sales by property type, sales by city, monthly and yearly trends |
+| `docs/details.jpg` | The detail page: ROI, profit and occupancy, property rankings, sales against days on market, agent ranking |
+| `cbre-real-estate-performance-dashboard.pbix` | The report itself, openable in Power BI Desktop, with the dataset it was built on |
+
+The .pbix carries the full dataset, which was supplied for this exercise. Since its provenance is not documented, treat everything in it as illustrative rather than as any company's real figures.
+
+The DAX sits inside the report's compressed data model rather than in this write-up; open the .pbix in Power BI Desktop to read the measures themselves.
 
 Built by [Malak Youssif](https://github.com/youssifmalak19-byte).
